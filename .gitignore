@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+*.venv
+# virtualenv created by venv in your folder
+ai_assistant_env/
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs, history, output files
+*.log
+*.sqlite3
+*.db
+chat_history.json
+video_audio.wav
+voice.wav
+temp_video.mp4
+input.wav
+output.wav
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models, large assets
+models/
+assets/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Streamlit cache/temp
+.streamlit/
+
+# Pytest cache
+.pytest_cache/
+
+# Node (if you use)
+node_modules/
